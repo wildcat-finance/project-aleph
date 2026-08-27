@@ -1,3 +1,5 @@
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/bd8ab0ca-0a9a-45e5-9858-d7457688f063" />
+
 # Project Aleph
 
 Project Aleph is Wildcat Protocol's evidence-backed Telegram interface. It
